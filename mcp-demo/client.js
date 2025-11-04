@@ -39,13 +39,13 @@ async function main() {
   console.log('[Client] Response:', result.content[0].text);
 
   // Call the hello tool with a custom name
-  console.log('[Client] Calling hello tool with custom name...');
-  const result2 = await client.callTool({
-    name: 'hello',
-    arguments: { name: 'MCP' },
-  });
+  // console.log('[Client] Calling hello tool with custom name...');
+  // const result2 = await client.callTool({
+  //   name: 'hello',
+  //   arguments: { name: 'MCP' },
+  // });
   
-  console.log('[Client] Response:', result2.content[0].text);
+  // console.log('[Client] Response:', result2.content[0].text);
 
   // Clean up
   await client.close();
